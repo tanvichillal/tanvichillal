@@ -1,16 +1,76 @@
-## Hi there 👋
+# Hi, I'm Tanvi 👋
 
-<!--
-**tanvichillal/tanvichillal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Backend Developer | AI/ML Enthusiast | Problem Solver
 
-Here are some ideas to get you started:
+🚀 Building real-world backend & AI-powered applications  
+💻 Passionate about scalable systems, cloud technologies, and practical problem solving  
+🌱 Currently learning Spring Boot, Docker, AWS, AI Agents & RAG Systems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+
+### 💡 Languages
+- Java
+- Python
+- JavaScript
+- SQL
+
+### ⚙️ Backend Development
+- Spring Boot
+- Node.js
+- REST APIs
+- JWT Authentication
+
+### 🗄 Databases
+- MySQL
+- MongoDB
+
+### 🤖 AI / Machine Learning
+- scikit-learn
+- pandas
+- numpy
+- OpenAI APIs
+
+### 🧰 Tools & Platforms
+- Git & GitHub
+- Docker
+- Postman
+- VS Code
+- Jupyter Notebook
+
+## 📚 Currently Learning
+
+- Spring Boot Microservices
+- Docker & AWS
+- AI Agents & RAG Systems
+- System Design
+- Backend Scalability
+
+---
+
+## 🎯 Goals
+
+- Build impactful real-world products
+- Master backend engineering
+- Explore AI-powered applications
+- Contribute to meaningful tech solutions
+
+---
+
+## 📈 GitHub Stats
+
+![Tanvi's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+
+---
+
+## 🌐 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/tanvichillal/
+- Email: chillaltanvi@gmail.com
+
+---
+
+⭐ Exploring technology through practical projects and continuous learning.
