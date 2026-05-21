@@ -13,18 +13,16 @@
 ### 💡 Languages
 - Java
 - Python
-- JavaScript
-- SQL
 
 ### ⚙️ Backend Development
 - Spring Boot
-- Node.js
+- Fast API
 - REST APIs
 - JWT Authentication
 
 ### 🗄 Databases
 - MySQL
-- MongoDB
+- PostgreSQL
 
 ### 🤖 AI / Machine Learning
 - scikit-learn
@@ -44,7 +42,6 @@
 - Spring Boot Microservices
 - Docker & AWS
 - AI Agents & RAG Systems
-- System Design
 - Backend Scalability
 
 ---
@@ -55,14 +52,6 @@
 - Master backend engineering
 - Explore AI-powered applications
 - Contribute to meaningful tech solutions
-
----
-
-## 📈 GitHub Stats
-
-![Tanvi's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
 
 ---
 
